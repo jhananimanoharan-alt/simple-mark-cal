@@ -1,4 +1,2 @@
-# simple-mark-cal
-to calculate student marks
-#objective 
- create student mark cal so that they can view it
+# version control practice
+this project is maintained using git
